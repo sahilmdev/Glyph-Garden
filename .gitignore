@@ -1,0 +1,12 @@
+# build output (recreate with: node build-extension.js)
+extension/
+*.zip
+
+# editor / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+*.log
